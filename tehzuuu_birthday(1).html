@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Tehzuuu 💗</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:linear-gradient(135deg,#ffe0ed,#fff0f6,#f8d8ff);color:#a52b65;text-align:center;overflow-x:hidden}
+section{padding:65px 20px}
+h1{font-size:clamp(35px,8vw,65px)}
+h2{font-size:30px;margin-bottom:20px}
+p{line-height:1.9;font-size:17px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(140deg,#ffd5e5,#fff0f7,#eecaff)}
+.hero h1{animation:glow 2s infinite alternate;color:#d63384}
+@keyframes glow{from{text-shadow:0 0 8px white}to{text-shadow:0 0 25px #ff69a6,0 0 40px white}}
+.btn{border:none;padding:14px 27px;border-radius:30px;background:#e75491;color:white;font-size:16px;margin:15px;cursor:pointer;box-shadow:0 5px 15px #d65b9180}
+.card{background:#ffffffb8;padding:28px;border-radius:25px;max-width:650px;margin:25px auto;box-shadow:0 8px 25px #d875a633}
+.heart{position:fixed;bottom:-30px;animation:float 7s linear infinite;pointer-events:none;z-index:5}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px;max-width:700px;margin:auto}
+.gallery img{width:100%;height:190px;object-fit:cover;border-radius:18px;border:3px solid white}
+.memory{background:#fff8fc;border-radius:20px;padding:20px;margin:15px auto;max-width:550px}
+.gift{font-size:85px;cursor:pointer;animation:bounce 1.5s infinite}
+@keyframes bounce{50%{transform:translateY(-15px)}}
+input{padding:13px;border:2px solid #f3a1c5;border-radius:20px;text-align:center;font-size:18px;width:180px;outline:none}
+.hidden{display:none}
+footer{padding:35px;color:#a52b65}
+</style>
+</head>
+<body>
+<section class="hero">
+ <p>🌸 A little surprise for someone special 🌸</p>
+ <h1>Happy Birthday<br>My Tehzuuu 💗</h1>
+ <p>My happiness, my favourite person, my sweetest blessing.</p>
+ <h2>17 • December • 2026 🎂</h2>
+ <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open Your Surprise 💌</button>
+ <p>Made with endless love 🌷</p>
+</section>
+<section>
+ <h2>🎀 Your Special Day Is Coming</h2>
+ <div class="card"><h1 id="countdown">Loading...</h1><p>Every second brings us closer to your beautiful day! 💗</p></div>
+</section>
+<section id="letter">
+ <h2>💌 A Letter From My Heart</h2>
+ <div class="card"><p>My Dearest Tehzuuu 💗🌸,<br><br>
+ Today is all about you, your smile, your happiness and all the beautiful things that make you special.
+ I don't know how to explain how precious you are to me. Every little conversation, every laugh, every memory and every moment means so much.
+ I pray that Allah fills your life with endless happiness, good health, success, peace and blessings. May all your beautiful dreams come true. Ameen. 🤲🏻
+ May your smile always shine and may your heart always find reasons to be happy.
+ Thank you for being such a beautiful part of my life. I wish I could give you all the happiness in the world.
+ <br><br>Happy Birthday, my Tehzuuu! 🎂💗<br><br>Forever sending you love and duas,<br>Yours, Dilshan 💗</p></div>
+</section>
+<section>
+ <h2>📸 Our Little Memory Garden</h2><p>Every little moment deserves a special place.</p>
+ <div class="gallery">
+  <img src="photo1.jpg" alt="Our memory 1"><img src="photo2.jpg" alt="Our memory 2">
+  <img src="photo3.jpg" alt="Our memory 3"><img src="photo4.jpg" alt="Our memory 4">
+ </div><p style="margin-top:15px">Replace these images with your favourite photos together 💗</p>
+</section>
+<section>
+ <h2>🌷 Little Things I Never Want To Forget</h2>
+ <div class="memory">💗 The first time we started talking.</div>
+ <div class="memory">🥹 Our cutest conversations and silly jokes.</div>
+ <div class="memory">🌸 The moments that made us smile.</div>
+ <div class="memory">💌 Every little memory that became special.</div>
+ <p>Add your real dates, chats and special memories here!</p>
+</section>
+<section><h2>🎀 My Little Promises</h2><div class="card"><p>🌸 I will always respect you.<br>💗 I will celebrate your happiness.<br>🥹 I will listen to you with care.<br>🤲🏻 I will always pray for your success.<br>✨ I will value every beautiful memory.</p></div></section>
+<section>
+ <h2>🔐 A Secret Just For You</h2><div class="card"><p>Enter the secret PIN to unlock my little surprise 💗</p><br>
+ <input type="password" id="pin" placeholder="Enter PIN"><br>
+ <button class="btn" onclick="unlock()">Unlock My Heart 💌</button>
+ <h2 id="secret" class="hidden">I LOVE YOU 143 💗🌸<br>You are my favourite notification! 🥹<br><br>Sending you a million virtual hugs and wishes.</h2>
+ </div>
+</section>
+<section>
+ <h2>🎁 One Last Surprise</h2><p>Tap the gift box, my favourite person!</p><div class="gift" onclick="openGift()">🎁</div>
+ <div class="card hidden" id="giftMessage"><h2>Surpriseeee! 💗</h2><p>If I could gift you one thing forever, it would be a life full of happiness, peace, success and beautiful smiles.<br><br>You deserve all the beautiful things in this world! 🌸</p></div>
+</section>
+<footer><h2>Happy Birthday Tehzuuu 💗</h2><p>17 December 2026 • A day as special as you 🌸</p><p>With love, Dilshan 🫶🏻</p><p>Made with love, just for you.</p></footer>
+<script>
+function updateCountdown(){
+ const birthday=new Date("December 17, 2026 00:00:00").getTime(),now=new Date().getTime(),distance=birthday-now;
+ if(distance<=0){document.getElementById("countdown").innerHTML="IT'S YOUR DAY! 🎂💗";return}
+ const days=Math.floor(distance/(1000*60*60*24)),hours=Math.floor((distance%(1000*60*60*24))/(1000*60*60)),minutes=Math.floor((distance%(1000*60*60))/(1000*60)),seconds=Math.floor((distance%(1000*60))/1000);
+ document.getElementById("countdown").innerHTML=`${days}d ${hours}h ${minutes}m ${seconds}s`;
+}
+setInterval(updateCountdown,1000);updateCountdown();
+function unlock(){const pin=document.getElementById("pin").value;if(pin==="143"){document.getElementById("secret").classList.remove("hidden")}else{alert("Oops! Try again 💗")}}
+function openGift(){document.getElementById("giftMessage").classList.remove("hidden")}
+const symbols=["💗","💕","🌸","✨","💖","🌷"];
+function createHeart(){const heart=document.createElement("div");heart.className="heart";heart.innerHTML=symbols[Math.floor(Math.random()*symbols.length)];heart.style.left=Math.random()*100+"vw";heart.style.fontSize=(15+Math.random()*22)+"px";heart.style.animationDuration=(4+Math.random()*5)+"s";document.body.appendChild(heart);setTimeout(()=>heart.remove(),9000)}
+setInterval(createHeart,450);
+</script>
+</body>
+</html>
